@@ -694,7 +694,7 @@ viewDifficultyChooser =
     in
     div [ class "difficulties" ]
         [ difficulty "button-cyan" "Piece of cake" { width = 5, height = 5, numberOfBombs = 3 }
-        , difficulty "button-green" "Beginner" { width = 9, height = 9, numberOfBombs = 10 }
+        , difficulty "button-green" "Novice" { width = 9, height = 9, numberOfBombs = 10 }
         , difficulty "button-yellow" "Intermediate" { width = 16, height = 16, numberOfBombs = 40 }
         , difficulty "button-pink" "Expert" { width = 30, height = 16, numberOfBombs = 99 }
         ]
