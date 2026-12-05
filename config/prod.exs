@@ -13,6 +13,6 @@ config :logger, level: :info
 
 config :minesweeper, MinesweeperWeb.Endpoint,
   http: [
-    # Listen on all IPv4 and IPv6 addresses.
-    ip: {0, 0, 0, 0, 0, 0, 0, 0}
+    # Listen only on localhost.
+    ip: {127, 0, 0, 1}
   ]
